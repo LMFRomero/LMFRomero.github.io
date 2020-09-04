@@ -1,0 +1,285 @@
+html { 
+    background: url(../img/cat_in_garden.jpg) no-repeat center center fixed;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+    height: 100%;
+  }
+
+.jumbotron {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background-color: transparent;
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+}
+
+.jumbotron .container {
+    position: relative;
+    top: 28%;
+    text-align: center;
+    max-width: 100%;
+}
+
+.jumbotron .container > * {
+    text-align: center;
+}
+
+.jumbotron .container h1 {
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 700;
+    font-size: 63px;
+    text-shadow: 0 0 5px grey;
+    
+    display: inline-block;
+
+    color: #f5eaea;
+
+    margin: 0 auto;
+
+    border-bottom: 1px solid grey;
+
+    width: auto;
+}
+
+.jumbotron .container h4 {
+    font-family: 'Montserrat', sans-serif;
+    font-style: italic;
+    font-size: 30px;
+
+    color: seashell;
+}
+
+.page-absolute {
+    position: absolute;
+    top: 100%;
+    height: auto;
+    width: 100%;
+}
+
+.container {
+    padding: 40px 180px;
+    max-width: 1280px;
+}
+
+.navbar {
+    position: fixed;
+    top: 15%;
+    right: 5%;
+    padding: 0;
+    
+    width : 110px;
+    
+    background-color: #4d4646;
+
+    z-index: 1000;
+
+    font-family: 'Montserrat', sans-serif;
+}
+
+.nav-item {
+    text-align: center;
+    font-size: 15px;
+    color: #f5eaea;
+}
+
+.nav-link {
+    color: #f5eaea;
+    padding: 20px 0;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: #7fcd91;
+}
+
+.navbar-nav .show > .nav-link,
+.navbar-nav .active > .nav-link,
+.navbar-nav .nav-link.show,
+.navbar-nav .nav-link.active {
+  background-color: #7fcd91;
+  color: black;
+}
+
+.background-1 {
+    background-color: #f0ece3;
+}
+
+.background-2 {
+    background-color: #dfd3c3;
+}
+
+.background-3 {
+    background-color: #596e79;  
+}
+
+.page-absolute hr {
+   margin: 40px 0px; 
+}
+
+#profile .row {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    text-align: justify;
+}
+
+.page-absolute h1 {
+    text-align: center;
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 50px;
+    margin: 30px 0px 60px 0px;
+    font-weight: 300;
+}
+
+#profile img {
+    vertical-align: middle;
+    width: 220px;
+    height:300px;
+
+    border-radius: 8px;
+    image-orientation: from-image;
+}
+
+#abilities ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+#projects ul > li > a {
+	-webkit-transition: all 0.3s;
+    -moz-transition: all 0.3s;
+    -o-transition: all 0.3s;
+    transition: all 0.3s;
+}
+
+#projects ul > li > a:hover {
+    font-size: 26px;
+}
+
+#projects li > a {
+    color: black;
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 20px;
+}
+
+#projects p {
+    text-align: justify;
+    font-family: 'Montserrat', sans-serif;
+}
+
+#projects a > i {
+    margin-right: 10px;
+}
+
+#projects a:hover {
+    text-decoration: underline;
+}
+
+#projects ul {
+    list-style-type: none;
+}
+
+#projects li {
+    padding: 10px 0;
+}
+
+#contact a {
+    color: black;
+    padding-left: 10px;
+}
+
+#contact a:hover {
+    text-decoration: underline;
+}
+
+#contact ul {
+    list-style-type: none;
+}
+
+#contact li {
+    padding: 10px 0; 
+}
+
+@media (min-width: 769px) {
+    .navbar-toggle {
+        display: none;
+    }
+
+    .navbar-collapse.collapse {
+        display: block!important;
+        height: auto!important;
+        padding-bottom: 0;
+        overflow: visible!important;
+    }
+}
+
+@media (max-width: 768px) {
+    .jumbotron .container h1 {
+        margin: 0 auto;
+        width: 300px;
+        font-size: 40px;
+    }
+
+    .jumbotron .container h4 {
+        font-size: 20px;
+    }
+
+    .navbar {
+        width: 100%;
+        height: 7%;
+        min-height: 71px;
+
+        top: 0;
+        left: 0;
+        right: 0;
+    }
+
+    .navbar-nav {
+        background-color: #5b5656;
+        width: 100%;
+    }
+
+    .navbar-header {
+        width: 100%;
+        height: 100%;
+    }
+
+    .navbar-toggle {
+        position: relative;
+        margin-top: 15px;
+        margin-bottom: 15px;
+        margin-left: 85%;
+        margin-right: 15px;
+
+
+        background-color: transparent;
+        border-radius: 5px;
+        border-width: 1px solid;
+        border-color: #f5eaea;
+    }
+
+    .navbar-toggle:hover, .navbar-toggle:focus {
+        background-color: #f5eaea;
+    }
+
+    .fa-bars {
+        color:#5b5656;
+    }
+
+    .container { padding: 60px 20px; min-width: 280px; }
+}
+
+@media only screen and (orientation: landscape) {
+    .jumbotron .container {
+        top: 20%;
+    }
+}
+
+@media (max-width: 1199px) {
+    #profile .row * {
+        text-align: center;
+    }
+}
+
