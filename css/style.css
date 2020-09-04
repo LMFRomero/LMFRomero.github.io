@@ -147,6 +147,34 @@ html {
     padding: 0;
 }
 
+#abilities li {
+    font-family: 'Montserrat', sans-serif;
+    padding: 5px 0px;
+}
+
+#abilities i {
+    padding-right: 10px;
+
+    -webkit-transition: all 0.3s;
+    -moz-transition: all 0.3s;
+    -o-transition: all 0.3s;
+    transition: all 0.3s;
+}
+
+#abilities h3 {
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 30px;
+}
+
+#abilities li:hover {
+    background-color: #ebe3d9;
+}
+
+#abilities li:hover i {
+    padding-right: 3px;
+    padding-left: 7px;
+}
+
 #projects ul > li > a {
 	-webkit-transition: all 0.3s;
     -moz-transition: all 0.3s;
