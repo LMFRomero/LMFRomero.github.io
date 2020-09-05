@@ -338,6 +338,10 @@ html {
         left: 5%;
     }
 
+    .navbar-nav .nav-item.dropdown {
+        display: none;
+    }
+
     .fa-bars {
         color:#5b5656;
     }
