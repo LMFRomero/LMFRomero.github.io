@@ -36,7 +36,10 @@
 <body data-spy="scroll" data-target="#my-navbar">
     <nav class="navbar" id="my-navbar">
         <div class="navbar-header">
-            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".collapse-my-nav">  
+            <a role="button" class="navbar-toggle" data-toggle="collapse" data-target=".languages" id="languages-nav-collapse">  
+                <img class="flag" alt="USA" src="../img/usa.svg"/>
+            </a>
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".collapse-my-nav" id="sections-nav-collapse">  
                 <i class="icon fas fa-bars fa-2x"></i>
             </button>
         </div>
@@ -58,8 +61,34 @@
                 <li class="nav-item">
                     <a class="nav-link" href="#contact">CONTACT</a>
                 </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link .fixed-change-language with-flag" data-toggle="dropdown" href="#" id="langDropdown">
+                        <img class="flag" alt="USA" src="../img/usa.svg"/>
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="langDropdown">
+                        <a class="dropdown-item with-flag" href="../pt-BR/index.html">
+                            <img class="flag" alt="Brazil" src="../img/brazil.svg"/>
+                        </a>
+                        <a class="dropdown-item with-flag" href="../ja/index.html">
+                            <img class="flag" alt="Japan" src="../img/japan.svg"/>
+                        </a>
+                    </div>
+                </li>
             </ul>
-        </div> 
+        </div>
+
+        <div class="collapse navbar-collapse languages">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link with-flag" href="../pt-BR/index.html">
+                        <img class="flag" alt="Brazil" src="../img/brazil.svg"/> <div>Portuguese</div>
+                    </a>
+                    <a class="nav-link with-flag" href="../ja/index.html">
+                        <img class="flag" alt="Japan" src="../img/japan.svg"/> <div>日本語</div>
+                    </a>
+                </li>
+            </ul>
+        </div>
     </nav>
     
 

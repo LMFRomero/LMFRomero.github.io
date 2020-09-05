@@ -91,6 +91,38 @@ html {
     font-weight: 500;
 }
 
+.flag {
+    width: 52px;
+    height: 52px;
+}
+
+.with-flag {
+    padding:10px 0px;
+}
+
+.navbar .dropdown {
+    width: 110px;
+}
+
+.navbar .dropdown-menu {
+    margin: 0px;
+    width: 110px;
+    padding:0px;
+    min-width: 0px;
+    background-color: inherit;
+    border: 0px;
+    border-radius: 0px;
+}
+
+.navbar .dropdown-item:hover, .navbar .dropdown-item:focus {
+    background-color: #7fcd91;
+}
+
+.navbar .dropdown-item {
+    text-align: center;
+    width: 110px;
+}
+
 .nav-link:hover {
     color: #7fcd91;
 }
@@ -241,6 +273,10 @@ html {
         padding-bottom: 0;
         overflow: visible!important;
     }
+
+    .languages .nav-link {
+        display: none;
+    }
 }
 
 @media (max-width: 768px) {
@@ -274,12 +310,13 @@ html {
         height: 100%;
     }
 
-    .navbar-toggle {
-        position: relative;
+    #sections-nav-collapse {
+        position: absolute;
         margin-top: 15px;
         margin-bottom: 15px;
-        margin-left: 85%;
+        margin-left: 15px;
         margin-right: 15px;
+        right: 5%;
 
 
         background-color: transparent;
@@ -288,8 +325,17 @@ html {
         border-color: #f5eaea;
     }
 
-    .navbar-toggle:hover, .navbar-toggle:focus {
+    #sections-nav-collapse:hover, #sections-nav-collapse:focus {
         background-color: #f5eaea;
+    }
+
+    #languages-nav-collapse {
+        position: absolute;
+        margin-top: 9.5px;
+        margin-bottom: 15px;
+        margin-left: 15px;
+        margin-right: 15px;
+        left: 5%;
     }
 
     .fa-bars {
