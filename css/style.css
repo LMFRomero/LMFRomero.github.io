@@ -157,6 +157,10 @@ html {
     text-align: justify;
 }
 
+#profile .self-description {
+    font-size: 20px;
+}
+
 .page-absolute h1 {
     text-align: center;
     font-family: 'Ubuntu', sans-serif;
